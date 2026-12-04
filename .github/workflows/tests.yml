@@ -79,8 +79,8 @@ jobs:
           # API Keys
           MORPH_API_KEY: ${{ secrets.MORPH_API_KEY }}
           CONVEX_DEPLOY_KEY: ${{ secrets.CONVEX_DEPLOY_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          AWS_BEARER_TOKEN_BEDROCK: ${{ secrets.AWS_BEARER_TOKEN_BEDROCK }}
+          # apps/www env validation requires a value; CI never calls a model, so a placeholder, never a real key.
+          ANTHROPIC_API_KEY: ci-placeholder-no-llm
           # Next.js public env vars
           NEXT_PUBLIC_CONVEX_URL: ${{ secrets.NEXT_PUBLIC_CONVEX_URL }}
           NEXT_PUBLIC_WWW_ORIGIN: ${{ secrets.NEXT_PUBLIC_WWW_ORIGIN }}
